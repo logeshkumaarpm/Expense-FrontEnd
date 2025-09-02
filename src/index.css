@@ -1,0 +1,129 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+body{
+  background-color: #eef0f3;
+}
+.container{
+  max-width: 500px;
+  background-color: white;
+  margin:0 auto;
+  border-radius: 10px;
+  padding: 10px;
+}
+.container h2{
+  text-align: center;
+}
+.expense-item{
+  border: 1px solid rgb(213, 211, 211);
+  border-radius: 5px;
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.expense-item.positive{
+  border-right: 4px solid #1fb31f;
+}
+.expense-item.negative{
+  border-right: 4px solid #c72828;
+}
+.expense-item.negative .amount{
+  color: #c72828;
+}
+.expense-item.positive .amount{
+  color: #1fb31f;
+}
+
+.expense-form{
+  border: 1px solid hsl(0, 4%, 66%);
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.expense-form h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.expense-form input{
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}.expense-form button {
+  display: block;
+  width: 100%;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: hsl(227, 85%, 57%); 
+  color: #ffffff;
+}
+.balance-container {
+  padding: 10px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc); /* smooth purple-blue gradient */
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 10px;
+}
+
+.currency-item {
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.15); /* glassy effect */
+  border-radius: 6px;
+  color: white;
+  width: 30%;
+  box-sizing: border-box;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.currency-item .title {
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-align: center;
+  opacity: 0.85;
+}
+
+.currency-item .amount {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.amount.green {
+  color: #4caf50; 
+}
+
+.amount.red {
+  color: #f44336; 
+}
+.expense-item{
+  position: relative;
+}
+.btn-container{
+  position:absolute;
+  top:0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-color: #b4a8a878;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  opacity: 0;
+  border-radius:5px;
+}
+.expense-item:hover .btn-container{
+  opacity: 1;
+  color: #eb4034;
+}
